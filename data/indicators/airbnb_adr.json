@@ -231,14 +231,14 @@
     },
     {
       "date": "2026-10-01",
-      "value": null
+      "value": 411.01847015207255
     },
     {
       "date": "2026-11-01",
-      "value": null
+      "value": 407.6388403441626
     }
   ],
   "geography": "Central Coast",
   "basis": "Existing published definition and date semantics retained",
-  "latestObservationMonth": "2026-09"
+  "latestObservationMonth": "2026-11"
 }

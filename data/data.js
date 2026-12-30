@@ -968,12 +968,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 12680
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "job_vacancies": {
     "slug": "job_vacancies",
@@ -1212,12 +1212,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 1525
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "business_confidence_cc": {
     "slug": "business_confidence_cc",
@@ -1943,12 +1943,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 1380800.6125
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "house_price_yoy": {
     "slug": "house_price_yoy",
@@ -2187,12 +2187,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 0.004936195568124249
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "house_rent": {
     "slug": "house_rent",
@@ -2431,12 +2431,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 765.2975
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "vacancy_rate": {
     "slug": "vacancy_rate",
@@ -2673,12 +2673,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 0.94
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "building_approvals_n": {
     "slug": "building_approvals_n",
@@ -3399,7 +3399,7 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-10-01",
-        "value": null
+        "value": 6.44
       },
       {
         "date": "2026-11-01",
@@ -3408,7 +3408,7 @@ const CC_ECONOMIC_DATA = {
     ],
     "geography": "Australia",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-09"
+    "latestObservationMonth": "2026-10"
   },
   "owner_occupier_credit": {
     "slug": "owner_occupier_credit",
@@ -3643,16 +3643,16 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-10-01",
-        "value": null
+        "value": 1782.021
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 1790.341
       }
     ],
     "geography": "Australia",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-09"
+    "latestObservationMonth": "2026-11"
   },
   "investor_credit": {
     "slug": "investor_credit",
@@ -3887,16 +3887,16 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-10-01",
-        "value": null
+        "value": 875.674
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 876.532
       }
     ],
     "geography": "Australia",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-09"
+    "latestObservationMonth": "2026-11"
   },
   "cra_recipients": {
     "slug": "cra_recipients",
@@ -4381,12 +4381,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 462722000
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "retail_tourism": {
     "slug": "retail_tourism",
@@ -4625,12 +4625,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 68961000
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "retail_discretionary": {
     "slug": "retail_discretionary",
@@ -4869,12 +4869,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 123736000
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "airbnb_revenue": {
     "slug": "airbnb_revenue",
@@ -5109,16 +5109,16 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-10-01",
-        "value": null
+        "value": 6715630.783814713
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 6365280.491974099
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-09"
+    "latestObservationMonth": "2026-11"
   },
   "vehicles_total": {
     "slug": "vehicles_total",
@@ -5357,12 +5357,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 1753
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "vehicles_private": {
     "slug": "vehicles_private",
@@ -5601,12 +5601,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 1324
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "vehicles_business": {
     "slug": "vehicles_business",
@@ -5843,12 +5843,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 193
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "cash_rate": {
     "slug": "cash_rate",
@@ -6577,12 +6577,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 3.88
       }
     ],
     "geography": "United States",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "bond_yield_10yr": {
     "slug": "bond_yield_10yr",
@@ -6822,14 +6822,14 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 4.993
       }
     ],
     "geography": "Australia",
     "sourceUrl": "https://www.rba.gov.au/statistics/tables/csv/f2.1-data.csv",
     "sourceSeriesId": "FCMYGBAG10",
     "basis": "average of daily end-of-day yields; RBA interpolated constant maturity",
-    "latestObservationMonth": "2026-10",
+    "latestObservationMonth": "2026-11",
     "validationStatus": "verified",
     "observationMonthKey": "YYYY-MM derived from date; never publication date",
     "dateSemantics": "Legacy effective dates retained for compatibility; yields are monthly observations, not cash-rate decision-day yields."
@@ -7069,12 +7069,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 61.9
       }
     ],
     "geography": "Australia",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "aud_usd": {
     "slug": "aud_usd",
@@ -7314,12 +7314,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 0.6643
       }
     ],
     "geography": "Australia",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "oil_price": {
     "slug": "oil_price",
@@ -7559,12 +7559,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 95.66238
       }
     ],
     "geography": "Global",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "iron_ore": {
     "slug": "iron_ore",
@@ -7799,16 +7799,16 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-10-01",
-        "value": null
+        "value": 94.31364
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 93.42381
       }
     ],
     "geography": "Global",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-09"
+    "latestObservationMonth": "2026-11"
   },
   "bulk_commodities": {
     "slug": "bulk_commodities",
@@ -8045,12 +8045,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 93.25227
       }
     ],
     "geography": "Australia",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "asx200": {
     "slug": "asx200",
@@ -8289,12 +8289,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 8929
       }
     ],
     "geography": "Australia",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "airbnb_adr": {
     "slug": "airbnb_adr",
@@ -8529,16 +8529,16 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-10-01",
-        "value": null
+        "value": 411.01847015207255
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 407.6388403441626
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-09"
+    "latestObservationMonth": "2026-11"
   },
   "unit_price": {
     "slug": "unit_price",
@@ -8777,12 +8777,12 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 749611.6275000001
       }
     ],
     "geography": "Central Coast",
     "basis": "Existing published definition and date semantics retained",
-    "latestObservationMonth": "2026-10"
+    "latestObservationMonth": "2026-11"
   },
   "nsw_household_total": {
     "slug": "nsw_household_total",
@@ -12403,14 +12403,18 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-10-01",
-        "value": null
+        "value": 69.0
+      },
+      {
+        "date": "2026-11-01",
+        "value": 66.0
       }
     ],
     "geography": "Australia",
     "sourceUrl": "https://www.roymorgan.com/morgan-poll/consumer-confidence-anz-roy-morgan-australian-cc-monthly-ratings",
     "sourceSeriesId": "publisher monthly ratings",
     "basis": "completed calendar-month survey index; no asterisk/provisional observations",
-    "latestObservationMonth": "2026-09",
+    "latestObservationMonth": "2026-11",
     "validationStatus": "verified",
     "observationMonthKey": "YYYY-MM derived from date; never publication date"
   },
@@ -12645,14 +12649,18 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-10-01",
-        "value": null
+        "value": -5.6
+      },
+      {
+        "date": "2026-11-01",
+        "value": -3.0
       }
     ],
     "geography": "Australia",
     "sourceUrl": "https://www.roymorgan.com/morgan-poll/consumer-confidence-anz-roy-morgan-australian-cc-monthly-ratings",
     "sourceSeriesId": "calculated calendar difference",
     "basis": "completed calendar-month survey index; no asterisk/provisional observations",
-    "latestObservationMonth": "2026-09",
+    "latestObservationMonth": "2026-11",
     "validationStatus": "verified",
     "observationMonthKey": "YYYY-MM derived from date; never publication date"
   },
@@ -12887,14 +12895,18 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-10-01",
-        "value": null
+        "value": -15.6
+      },
+      {
+        "date": "2026-11-01",
+        "value": -18.5
       }
     ],
     "geography": "Australia",
     "sourceUrl": "https://www.roymorgan.com/morgan-poll/consumer-confidence-anz-roy-morgan-australian-cc-monthly-ratings",
     "sourceSeriesId": "calculated calendar difference",
     "basis": "completed calendar-month survey index; no asterisk/provisional observations",
-    "latestObservationMonth": "2026-09",
+    "latestObservationMonth": "2026-11",
     "validationStatus": "verified",
     "observationMonthKey": "YYYY-MM derived from date; never publication date"
   },
@@ -13130,13 +13142,17 @@ const CC_ECONOMIC_DATA = {
       {
         "date": "2026-10-01",
         "value": 80.4
+      },
+      {
+        "date": "2026-11-01",
+        "value": 78.2
       }
     ],
     "geography": "Australia",
     "sourceUrl": "https://www.rba.gov.au/statistics/tables/csv/h3-data.csv",
     "sourceSeriesId": "GICWMICS",
     "basis": "seasonally adjusted; Westpac\u2013Melbourne Institute index republished by RBA H3",
-    "latestObservationMonth": "2026-10",
+    "latestObservationMonth": "2026-11",
     "validationStatus": "verified",
     "observationMonthKey": "YYYY-MM derived from date; never publication date"
   },
@@ -13371,14 +13387,18 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-10-01",
-        "value": null
+        "value": -11.4
+      },
+      {
+        "date": "2026-11-01",
+        "value": -12.2
       }
     ],
     "geography": "Australia",
     "sourceUrl": "https://www.roymorgan.com/morgan-poll/consumer-confidence-anz-roy-morgan-australian-cc-monthly-ratings",
     "sourceSeriesId": "ANZ monthly index minus GICWMICS",
     "basis": "arithmetic difference of differently constructed survey indices; not a calibrated common-scale sentiment measure",
-    "latestObservationMonth": "2026-09",
+    "latestObservationMonth": "2026-11",
     "validationStatus": "verified",
     "observationMonthKey": "YYYY-MM derived from date; never publication date"
   },
@@ -13614,13 +13634,17 @@ const CC_ECONOMIC_DATA = {
       {
         "date": "2026-10-01",
         "value": 4.898
+      },
+      {
+        "date": "2026-11-01",
+        "value": 4.737
       }
     ],
     "geography": "Australia",
     "sourceUrl": "https://www.rba.gov.au/statistics/tables/csv/f2.1-data.csv",
     "sourceSeriesId": "FCMYGBAG2",
     "basis": "average of daily end-of-day yields; RBA interpolated constant maturity",
-    "latestObservationMonth": "2026-10",
+    "latestObservationMonth": "2026-11",
     "validationStatus": "verified",
     "observationMonthKey": "YYYY-MM derived from date; never publication date"
   },
@@ -13856,13 +13880,17 @@ const CC_ECONOMIC_DATA = {
       {
         "date": "2026-10-01",
         "value": 4.879
+      },
+      {
+        "date": "2026-11-01",
+        "value": 4.653
       }
     ],
     "geography": "Australia",
     "sourceUrl": "https://www.rba.gov.au/statistics/tables/csv/f2.1-data.csv",
     "sourceSeriesId": "FCMYGBAG3",
     "basis": "average of daily end-of-day yields; RBA interpolated constant maturity",
-    "latestObservationMonth": "2026-10",
+    "latestObservationMonth": "2026-11",
     "validationStatus": "verified",
     "observationMonthKey": "YYYY-MM derived from date; never publication date"
   },
@@ -14098,13 +14126,17 @@ const CC_ECONOMIC_DATA = {
       {
         "date": "2026-10-01",
         "value": 4.937
+      },
+      {
+        "date": "2026-11-01",
+        "value": 4.684
       }
     ],
     "geography": "Australia",
     "sourceUrl": "https://www.rba.gov.au/statistics/tables/csv/f2.1-data.csv",
     "sourceSeriesId": "FCMYGBAG5",
     "basis": "average of daily end-of-day yields; RBA interpolated constant maturity",
-    "latestObservationMonth": "2026-10",
+    "latestObservationMonth": "2026-11",
     "validationStatus": "verified",
     "observationMonthKey": "YYYY-MM derived from date; never publication date"
   },
@@ -14340,13 +14372,17 @@ const CC_ECONOMIC_DATA = {
       {
         "date": "2026-10-01",
         "value": 36.7
+      },
+      {
+        "date": "2026-11-01",
+        "value": 25.6
       }
     ],
     "geography": "Australia",
     "sourceUrl": "https://www.rba.gov.au/statistics/tables/csv/f2.1-data.csv",
     "sourceSeriesId": "calculated: FCMYGBAG10 - FCMYGBAG2",
     "basis": "100 \u00d7 (10Y \u2212 2Y), both same-month RBA averages; missing input => blank",
-    "latestObservationMonth": "2026-10",
+    "latestObservationMonth": "2026-11",
     "validationStatus": "verified",
     "observationMonthKey": "YYYY-MM derived from date; never publication date"
   },
@@ -14581,13 +14617,17 @@ const CC_ECONOMIC_DATA = {
       {
         "date": "2026-10-01",
         "value": -0.3
+      },
+      {
+        "date": "2026-11-01",
+        "value": -0.5
       }
     ],
     "geography": "Australia",
     "sourceUrl": "https://www.proptrack.com.au/home-price-index/",
     "sourceSeriesId": "PropTrack / National / All dwellings / mom (descriptive mapping; no supplier code supplied)",
     "basis": "Publisher-reported, nominal all dwellings; historical release compilation, not verified latest-revised back-series",
-    "latestObservationMonth": "2026-10",
+    "latestObservationMonth": "2026-11",
     "observationMonthKey": "YYYY-MM observation month, not release date",
     "validationStatus": "verified",
     "contextNarrative": "PropTrack all-dwellings housing measure, distinct from Central Coast REA average prices. Historical report compilation with mixed published precision and revision vintages; no growth is calculated from medians. See the PropTrack source notice in National & Global Context.",
@@ -14824,13 +14864,17 @@ const CC_ECONOMIC_DATA = {
       {
         "date": "2026-10-01",
         "value": -1.9
+      },
+      {
+        "date": "2026-11-01",
+        "value": -4.1
       }
     ],
     "geography": "Australia",
     "sourceUrl": "https://www.proptrack.com.au/home-price-index/",
     "sourceSeriesId": "PropTrack / National / All dwellings / yoy (descriptive mapping; no supplier code supplied)",
     "basis": "Publisher-reported, nominal all dwellings; historical release compilation, not verified latest-revised back-series",
-    "latestObservationMonth": "2026-10",
+    "latestObservationMonth": "2026-11",
     "observationMonthKey": "YYYY-MM observation month, not release date",
     "validationStatus": "verified",
     "contextNarrative": "PropTrack all-dwellings housing measure, distinct from Central Coast REA average prices. Historical report compilation with mixed published precision and revision vintages; no growth is calculated from medians. See the PropTrack source notice in National & Global Context.",
@@ -15067,13 +15111,17 @@ const CC_ECONOMIC_DATA = {
       {
         "date": "2026-10-01",
         "value": 871000
+      },
+      {
+        "date": "2026-11-01",
+        "value": 859000
       }
     ],
     "geography": "Australia",
     "sourceUrl": "https://www.proptrack.com.au/home-price-index/",
     "sourceSeriesId": "PropTrack / National / All dwellings / median_value (descriptive mapping; no supplier code supplied)",
     "basis": "Publisher-reported, nominal all dwellings; historical release compilation, not verified latest-revised back-series",
-    "latestObservationMonth": "2026-10",
+    "latestObservationMonth": "2026-11",
     "observationMonthKey": "YYYY-MM observation month, not release date",
     "validationStatus": "verified",
     "contextNarrative": "PropTrack all-dwellings housing measure, distinct from Central Coast REA average prices. Historical report compilation with mixed published precision and revision vintages; no growth is calculated from medians. See the PropTrack source notice in National & Global Context.",
@@ -15310,13 +15358,17 @@ const CC_ECONOMIC_DATA = {
       {
         "date": "2026-10-01",
         "value": -0.4
+      },
+      {
+        "date": "2026-11-01",
+        "value": -0.6
       }
     ],
     "geography": "Sydney GCCSA",
     "sourceUrl": "https://www.proptrack.com.au/home-price-index/",
     "sourceSeriesId": "PropTrack / Sydney / All dwellings / mom (descriptive mapping; no supplier code supplied)",
     "basis": "Publisher-reported, nominal all dwellings; historical release compilation, not verified latest-revised back-series",
-    "latestObservationMonth": "2026-10",
+    "latestObservationMonth": "2026-11",
     "observationMonthKey": "YYYY-MM observation month, not release date",
     "validationStatus": "verified",
     "contextNarrative": "PropTrack all-dwellings housing measure, distinct from Central Coast REA average prices. Historical report compilation with mixed published precision and revision vintages; no growth is calculated from medians. See the PropTrack source notice in National & Global Context.",
@@ -15553,13 +15605,17 @@ const CC_ECONOMIC_DATA = {
       {
         "date": "2026-10-01",
         "value": -6.6
+      },
+      {
+        "date": "2026-11-01",
+        "value": -8.4
       }
     ],
     "geography": "Sydney GCCSA",
     "sourceUrl": "https://www.proptrack.com.au/home-price-index/",
     "sourceSeriesId": "PropTrack / Sydney / All dwellings / yoy (descriptive mapping; no supplier code supplied)",
     "basis": "Publisher-reported, nominal all dwellings; historical release compilation, not verified latest-revised back-series",
-    "latestObservationMonth": "2026-10",
+    "latestObservationMonth": "2026-11",
     "observationMonthKey": "YYYY-MM observation month, not release date",
     "validationStatus": "verified",
     "contextNarrative": "PropTrack all-dwellings housing measure, distinct from Central Coast REA average prices. Historical report compilation with mixed published precision and revision vintages; no growth is calculated from medians. See the PropTrack source notice in National & Global Context.",
@@ -15796,13 +15852,17 @@ const CC_ECONOMIC_DATA = {
       {
         "date": "2026-10-01",
         "value": 1169000
+      },
+      {
+        "date": "2026-11-01",
+        "value": 1147000
       }
     ],
     "geography": "Sydney GCCSA",
     "sourceUrl": "https://www.proptrack.com.au/home-price-index/",
     "sourceSeriesId": "PropTrack / Sydney / All dwellings / median_value (descriptive mapping; no supplier code supplied)",
     "basis": "Publisher-reported, nominal all dwellings; historical release compilation, not verified latest-revised back-series",
-    "latestObservationMonth": "2026-10",
+    "latestObservationMonth": "2026-11",
     "observationMonthKey": "YYYY-MM observation month, not release date",
     "validationStatus": "verified",
     "contextNarrative": "PropTrack all-dwellings housing measure, distinct from Central Coast REA average prices. Historical report compilation with mixed published precision and revision vintages; no growth is calculated from medians. See the PropTrack source notice in National & Global Context.",
@@ -16114,7 +16174,7 @@ const CC_ECONOMIC_DATA = {
     "contextNarrative": "Monthly new registrations can provide a signal of household and business vehicle-purchasing activity. Compare battery-EV registrations with oil prices to explore possible associations and lags; these observational data do not establish a causal effect. Model availability, incentives, charging infrastructure, financing and delivery timing may also influence registrations. No missing-value filling is applied.",
     "geography": "Central Coast model scope; upstream geographical filter unverified",
     "basis": "Monthly workbook observations; battery-electric vehicles only, excluding PHEVs (owner-confirmed 26 November 2026). New vehicle registrations during the observation month, not registered fleet stock (owner-confirmed 26 November 2026). Upstream extraction filters remain independently unverified.",
-    "latestObservationMonth": "2026-10",
+    "latestObservationMonth": "2026-11",
     "validationStatus": "owner_confirmed_definition_upstream_unverified",
     "observationMonthKey": "YYYY-MM derived from workbook Effective Date, not publication date",
     "series": [
@@ -16340,7 +16400,7 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 340
       }
     ]
   },
@@ -16358,7 +16418,7 @@ const CC_ECONOMIC_DATA = {
     "contextNarrative": "",
     "geography": "Central Coast",
     "basis": "Monthly count from the Residential Vacancies workbook column; not a percentage and not derived from the vacancy-rate series. Upstream count extraction has not been independently verified.",
-    "latestObservationMonth": "2026-10",
+    "latestObservationMonth": "2026-11",
     "validationStatus": "owner_supplied_source_unverified",
     "observationMonthKey": "YYYY-MM derived from workbook Effective Date; effective-day dates retained for compatibility",
     "series": [
@@ -16584,7 +16644,7 @@ const CC_ECONOMIC_DATA = {
       },
       {
         "date": "2026-11-01",
-        "value": null
+        "value": 359
       }
     ]
   }

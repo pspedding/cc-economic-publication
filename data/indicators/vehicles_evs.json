@@ -12,7 +12,7 @@
   "contextNarrative": "Monthly new registrations can provide a signal of household and business vehicle-purchasing activity. Compare battery-EV registrations with oil prices to explore possible associations and lags; these observational data do not establish a causal effect. Model availability, incentives, charging infrastructure, financing and delivery timing may also influence registrations. No missing-value filling is applied.",
   "geography": "Central Coast model scope; upstream geographical filter unverified",
   "basis": "Monthly workbook observations; battery-electric vehicles only, excluding PHEVs (owner-confirmed 26 November 2026). New vehicle registrations during the observation month, not registered fleet stock (owner-confirmed 26 November 2026). Upstream extraction filters remain independently unverified.",
-  "latestObservationMonth": "2026-10",
+  "latestObservationMonth": "2026-11",
   "validationStatus": "owner_confirmed_definition_upstream_unverified",
   "observationMonthKey": "YYYY-MM derived from workbook Effective Date, not publication date",
   "series": [
@@ -238,7 +238,7 @@
     },
     {
       "date": "2026-11-01",
-      "value": null
+      "value": 340
     }
   ]
 }

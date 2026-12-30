@@ -229,14 +229,18 @@
     },
     {
       "date": "2026-10-01",
-      "value": null
+      "value": -11.4
+    },
+    {
+      "date": "2026-11-01",
+      "value": -12.2
     }
   ],
   "geography": "Australia",
   "sourceUrl": "https://www.roymorgan.com/morgan-poll/consumer-confidence-anz-roy-morgan-australian-cc-monthly-ratings",
   "sourceSeriesId": "ANZ monthly index minus GICWMICS",
   "basis": "arithmetic difference of differently constructed survey indices; not a calibrated common-scale sentiment measure",
-  "latestObservationMonth": "2026-09",
+  "latestObservationMonth": "2026-11",
   "validationStatus": "verified",
   "observationMonthKey": "YYYY-MM derived from date; never publication date"
 }

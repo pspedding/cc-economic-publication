@@ -231,7 +231,7 @@
     },
     {
       "date": "2026-10-01",
-      "value": null
+      "value": 6.44
     },
     {
       "date": "2026-11-01",
@@ -240,5 +240,5 @@
   ],
   "geography": "Australia",
   "basis": "Existing published definition and date semantics retained",
-  "latestObservationMonth": "2026-09"
+  "latestObservationMonth": "2026-10"
 }

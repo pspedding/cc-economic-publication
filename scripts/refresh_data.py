@@ -10,6 +10,7 @@ def load_config(path):
     path=pathlib.Path(path).resolve();c=json.loads(path.read_text())
     def resolve(v):return str((path.parent/pathlib.Path(v).expanduser()).resolve())
     for k in ['baseline','additional','additional_metadata','output_root']:c[k]=resolve(c[k])
+    if c.get('housing'):c['housing']['path']=resolve(c['housing']['path'])
     if c['workbook'].get('path'):c['workbook']['path']=resolve(c['workbook']['path'])
     c['protected_paths']=[resolve(p) for p in c.get('protected_paths',[])]
     if c.get('automatic'):
@@ -141,6 +142,7 @@ def run(config,mode='on-demand',workbook_url=None):
     protected=[REPO]+[pathlib.Path(p).expanduser().resolve() for p in config.get('protected_paths',[])]
     inputs=[pathlib.Path(config[k]).expanduser().resolve() for k in ['baseline','additional','additional_metadata']]
     if config['workbook'].get('path'):inputs.append(pathlib.Path(config['workbook']['path']).expanduser().resolve())
+    if config.get('housing'):inputs.append(pathlib.Path(config['housing']['path']).expanduser().resolve())
     if (out/'.git').exists() or any(out==p or out.is_relative_to(p) for p in protected) or any(p==out or p.is_relative_to(out) for p in inputs):raise ValueError('Unsafe staging output location')
     out.mkdir(parents=True,exist_ok=True)
     with (out/'refresh.lock').open('a') as lock:
@@ -157,9 +159,43 @@ def run(config,mode='on-demand',workbook_url=None):
             csvpath=pathlib.Path(t)/'additional.csv';mpath=pathlib.Path(t)/'metadata.json'
             csvpath.write_bytes(csvraw);mpath.write_bytes(metaraw)
             proposed,excluded=merge(core,csvpath,mpath)
+        housing_raw=None
+        housing_slugs={
+            'au_dwelling_mom','au_dwelling_yoy','au_dwelling_median_value',
+            'sydney_dwelling_mom','sydney_dwelling_yoy','sydney_dwelling_median_value'}
+        present=housing_slugs & set(old)
+        if present and present!=housing_slugs or present & set(proposed):
+            raise ValueError('Unexpected housing indicator inventory')
+        if config.get('housing') and present!=housing_slugs:
+            raise ValueError('Housing source requires six existing indicators')
+        for slug in sorted(present):proposed[slug]=copy.deepcopy(old[slug])
+        if config.get('housing'):
+            housing_raw=pathlib.Path(config['housing']['path']).read_bytes()
+            if digest(housing_raw)!=config['housing']['sha256']:
+                raise ValueError('Housing source checksum mismatch')
+            housing=json.loads(housing_raw)
+            if set(housing)!=housing_slugs:raise ValueError('Housing series coverage mismatch')
+            for slug,value in housing.items():
+                if isinstance(value,bool) or not isinstance(value,(int,float)) or not math.isfinite(value):
+                    raise ValueError('Invalid housing observation')
+                points=index(proposed[slug]['series'])
+                if '2026-11' in points or max(points)>='2026-11':
+                    raise ValueError('Housing observation is not a new month')
+                proposed[slug]['series'].append({'date':'2026-11-01','value':value})
+        # Approved definitions (including CPI methodology and EV caveats) are the
+        # authority. A newer extractor may have older generic metadata; import
+        # its observations without replacing the published definitions.
+        for slug in proposed:
+            points=proposed[slug]['series']
+            published=index(old[slug]['series'])
+            for point in points:
+                key=point['date'][:7]
+                if key in published:point['date']=published[key]['date']
+            proposed[slug]=copy.deepcopy(old[slug])
+            proposed[slug]['series']=points
         approvals=config.get('approvals',[])
-        prov=lambda slug,key:{'source':config['workbook']['logical_path'] if slug in core else 'validated additional indicators',
-          'source_sha256':digest(raw) if slug in core else digest(csvraw),'source_revision':config['workbook']['revision'] if slug in core else digest(csvraw),
+        prov=lambda slug,key:{'source':config['workbook']['logical_path'] if slug in core else config['housing']['source_url'] if slug in housing_slugs and housing_raw else 'validated additional indicators',
+          'source_sha256':digest(raw) if slug in core else digest(housing_raw) if slug in housing_slugs and housing_raw else digest(csvraw),'source_revision':config['workbook']['revision'] if slug in core else config['housing']['report_sha256'] if slug in housing_slugs and housing_raw else digest(csvraw),
           'sheet':config.get('sheet','Interest Rate Decisions') if slug in core else '', 'cell':cells.get((slug,key),'')}
         candidate,audit=reconcile(old,proposed,approvals,prov)
         automatic=None
@@ -202,6 +238,7 @@ def run(config,mode='on-demand',workbook_url=None):
             automatic={'staged':staged,'report':report,'run_record':record_raw}
         manifest={'workbook_sha256':digest(raw),'workbook_revision':config['workbook']['revision'],'logical_source':config['workbook']['logical_path'],
           'baseline_sha256':digest(base_raw),'additional_sha256':digest(csvraw),'additional_metadata_sha256':digest(metaraw),
+          'housing_sha256':digest(housing_raw) if housing_raw else None,
           'mode':mode,'formula_caches_checked':caches,'approvals':approvals,'automatic':{k:digest(v) for k,v in (automatic or {}).items()}}
         manifest['date_policy']={'sheet':config.get('sheet','Interest Rate Decisions'),'column':config.get('date_column','Effective Date'),'semantics':'preserve_source_dates; calendar-month join'}
         manifest['automatic_policy']={k:config['automatic'].get(k,{}) for k in ['mapping','max_lag_months','approvals','approved_providers']} if mode=='monthly' else None
@@ -209,7 +246,7 @@ def run(config,mode='on-demand',workbook_url=None):
         manifest['code_sha256']={p.name:digest(p.read_bytes()) for p in [pathlib.Path(__file__),REPO/'scripts/build_data.py',REPO/'scripts/macro_data.py']}
         runid=digest(encode(manifest));dest=out/'runs'/runid
         snapshots=out/'snapshots';snapshots.mkdir(exist_ok=True)
-        for b,s in [(raw,'.xlsx'),(base_raw,'.json'),(csvraw,'.csv'),(metaraw,'.json')]+[(b,'.'+k) for k,b in (automatic or {}).items()]:snapshot(snapshots,b,s)
+        for b,s in [(raw,'.xlsx'),(base_raw,'.json'),(csvraw,'.csv'),(metaraw,'.json')]+([(housing_raw,'.housing.json')] if housing_raw else [])+[(b,'.'+k) for k,b in (automatic or {}).items()]:snapshot(snapshots,b,s)
         with tempfile.TemporaryDirectory(dir=out) as t:
             temp=pathlib.Path(t);write_outputs(candidate,excluded,temp/'data')
             (temp/'manifest.json').write_bytes(encode(manifest));(temp/'changes.json').write_bytes(encode(audit))
