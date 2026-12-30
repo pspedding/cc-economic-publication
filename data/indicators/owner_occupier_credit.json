@@ -231,14 +231,14 @@
     },
     {
       "date": "2026-10-01",
-      "value": null
+      "value": 1782.021
     },
     {
       "date": "2026-11-01",
-      "value": null
+      "value": 1790.341
     }
   ],
   "geography": "Australia",
   "basis": "Existing published definition and date semantics retained",
-  "latestObservationMonth": "2026-09"
+  "latestObservationMonth": "2026-11"
 }

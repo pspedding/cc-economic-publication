@@ -1,0 +1,69 @@
+indicator_id,display_name,geography,unit,previous_latest_month,previous_latest_value,proposed_latest_month,proposed_latest_value
+airbnb_adr,STRA Average Daily Rate (ADR),Central Coast,AUD,2026-09,401.9807621572683,2026-11,407.6388403441626
+airbnb_revenue,Short-Term Rental Gross Revenue,Central Coast,AUD,2026-09,4996218.892852688,2026-11,6365280.491974099
+anz_consumer_confidence,ANZ–Roy Morgan Consumer Confidence (Monthly),Australia,index points,2026-09,74.6,2026-11,66.0
+anz_consumer_confidence_mom,ANZ–Roy Morgan Confidence — Monthly Point Change,Australia,index points,2026-09,0.2,2026-11,-3.0
+anz_consumer_confidence_yoy,ANZ–Roy Morgan Confidence — Annual Point Change,Australia,index points,2026-09,-12.7,2026-11,-18.5
+anz_minus_westpac,ANZ minus Westpac — Survey Index Difference,Australia,index points,2026-09,-9.8,2026-11,-12.2
+asx200,ASX 200,Australia,points,2026-10,8908.1,2026-11,8929
+au_dwelling_median_value,National All Dwellings — Median Dwelling Value,Australia,AUD,2026-10,871000,2026-11,859000
+au_dwelling_mom,National All Dwellings — Monthly Growth,Australia,%,2026-10,-0.3,2026-11,-0.5
+au_dwelling_yoy,National All Dwellings — Annual Growth,Australia,%,2026-10,-1.9,2026-11,-4.1
+aud_usd,AUD/USD Exchange Rate,Australia,USD,2026-10,0.704,2026-11,0.6643
+avg_mortgage_rate,Average Mortgage Rate,Australia,%,2026-09,6.2,2026-10,6.44
+bond_spread_10y_2y,AU Government Yield Spread — 10Y minus 2Y,Australia,basis points,2026-10,36.7,2026-11,25.6
+bond_yield_10yr,AU 10-Year Bond Yield,Australia,%,2026-10,5.265,2026-11,4.993
+bond_yield_2yr,AU 2-Year Government Bond Yield (Monthly Average),Australia,%,2026-10,4.898,2026-11,4.737
+bond_yield_3yr,AU 3-Year Government Bond Yield (Monthly Average),Australia,%,2026-10,4.879,2026-11,4.653
+bond_yield_5yr,AU 5-Year Government Bond Yield (Monthly Average),Australia,%,2026-10,4.937,2026-11,4.684
+building_approvals_n,Building Approvals (count),Central Coast,dwellings,2026-09,66,2026-09,66
+building_approvals_v,Building Approvals (value $000),Central Coast,AUD $000,2026-09,40104.077,2026-09,40104.077
+bulk_commodities,RBA Bulk Commodities Index (AUD),Australia,index (2024/25=100),2026-10,91.22774,2026-11,93.25227
+business_confidence_cc,CC Business Confidence,Central Coast,index,2026-09,-50,2026-09,-50
+business_confidence_nsw,NSW Business Confidence,New South Wales,index,2026-09,-65,2026-09,-65
+cash_rate,RBA Cash Rate,Australia,%,2026-11,4.85,2026-11,4.85
+cpi_trimmed_mean_yoy,CPI Inflation — Trimmed Mean (YoY),Australia,%,2026-10,3.8,2026-10,3.8
+cpi_yoy,CPI Inflation — Headline (YoY),Australia,%,2026-10,4.9,2026-10,4.9
+cra_recipients,Commonwealth Rent Assistance Recipients,Central Coast,persons,2026-09,28065,2026-09,28065
+employment_pop_ratio,Employment-to-Population Ratio,Central Coast,%,2026-10,57.489,2026-10,57.489
+house_price,Average House Price,Central Coast,AUD,2026-10,1337681.634,2026-11,1380800.6125
+house_price_yoy,House Price Growth (YoY),Central Coast,%,2026-10,-0.043097136090542096,2026-11,0.004936195568124249
+house_rent,Average Weekly Rent,Central Coast,AUD/week,2026-10,747.5,2026-11,765.2975
+investor_credit,Investor Housing Credit,Australia,AUD $B,2026-09,867.971,2026-11,876.532
+iron_ore,Iron Ore Spot Price,Global,USD/t,2026-09,100.44091,2026-11,93.42381
+job_vacancies,Job Vacancies (Internet),Central Coast,count,2026-10,1632,2026-11,1525
+jobseeker,JobSeeker Recipients,Central Coast,persons,2026-10,12635,2026-11,12680
+labour_participation,Labour Force Participation Rate,Central Coast,%,2026-10,60.41,2026-10,60.41
+nsw_household_discretionary,NSW Household Spending — Discretionary (SA),New South Wales,AUD million,2026-09,17030.4,2026-09,17030.4
+nsw_household_hospitality,NSW Household Spending — Hospitality (SA),New South Wales,AUD million,2026-09,3914.2,2026-09,3914.2
+nsw_household_total,NSW Household Spending — Total (SA),New South Wales,AUD million,2026-09,25863.5,2026-09,25863.5
+nsw_household_transport,NSW Household Spending — Transport (SA),New South Wales,AUD million,2026-09,4508.0,2026-09,4508.0
+nsw_household_yoy,NSW Household Spending — Annual Growth,New South Wales,%,2026-09,5.6,2026-09,5.6
+nsw_retail_clothing,NSW Experimental Retail — Clothing (SA),New South Wales,AUD million,2026-09,1116.3,2026-09,1116.3
+nsw_retail_department_online,NSW Experimental Retail — Department Stores / Large Online (SA),New South Wales,AUD million,2026-09,475.2,2026-09,475.2
+nsw_retail_food,NSW Experimental Retail — Food (SA),New South Wales,AUD million,2026-09,4512.5,2026-09,4512.5
+nsw_retail_hospitality,NSW Experimental Retail — Hospitality (SA),New South Wales,AUD million,2026-09,1813.0,2026-09,1813.0
+nsw_retail_household_goods,NSW Experimental Retail — Household Goods (SA),New South Wales,AUD million,2026-09,1890.2,2026-09,1890.2
+nsw_retail_mom,NSW Experimental Retail — Monthly Growth,New South Wales,%,2026-09,-0.08045,2026-09,-0.08045
+nsw_retail_other,NSW Experimental Retail — Other (SA),New South Wales,AUD million,2026-09,2116.3,2026-09,2116.3
+nsw_retail_total,NSW Experimental Retail Turnover (SA),New South Wales,AUD million,2026-09,11923.5,2026-09,11923.5
+nsw_retail_yoy,NSW Experimental Retail — Annual Growth,New South Wales,%,2026-09,3.97646,2026-09,3.97646
+oil_price,"Oil Price (Brent, USD/bbl)",Global,USD/bbl,2026-10,123.92727,2026-11,95.66238
+owner_occupier_credit,Owner-Occupier Housing Credit,Australia,AUD $B,2026-09,1769.026,2026-11,1790.341
+rba_twi,AUD Trade-Weighted Index,Australia,index,2026-10,65.2,2026-11,61.9
+residential_vacancies,Residential Vacancies,Central Coast,count,2026-10,366,2026-11,359
+retail_discretionary,Discretionary Retail Spend,Central Coast,AUD,2026-10,109012000,2026-11,123736000
+retail_total,Total Retail Spend,Central Coast,AUD,2026-10,469860000,2026-11,462722000
+retail_tourism,Tourism & Entertainment Spend,Central Coast,AUD,2026-10,76105000,2026-11,68961000
+sydney_dwelling_median_value,Sydney All Dwellings — Median Dwelling Value,Sydney GCCSA,AUD,2026-10,1169000,2026-11,1147000
+sydney_dwelling_mom,Sydney All Dwellings — Monthly Growth,Sydney GCCSA,%,2026-10,-0.4,2026-11,-0.6
+sydney_dwelling_yoy,Sydney All Dwellings — Annual Growth,Sydney GCCSA,%,2026-10,-6.6,2026-11,-8.4
+unemployment,Unemployment Rate,Central Coast,%,2026-10,4.83,2026-10,4.83
+unit_price,Average Unit Price,Central Coast,AUD,2026-10,746192.878,2026-11,749611.6275000001
+us_fed_rate,US Federal Funds Rate,United States,%,2026-10,3.88,2026-11,3.88
+vacancy_rate,Residential Vacancy Rate,Central Coast,%,2026-10,0.96,2026-11,0.94
+vehicles_business,Business Vehicle Registrations,Central Coast,count,2026-10,214,2026-11,193
+vehicles_evs,Electric Vehicles (EVs),Central Coast model scope; upstream geographical filter unverified,count,2026-10,426,2026-11,340
+vehicles_private,Private Vehicle Registrations,Central Coast,count,2026-10,1586,2026-11,1324
+vehicles_total,Total New Vehicle Registrations,Central Coast,count,2026-10,2068,2026-11,1753
+westpac_consumer_sentiment,Westpac–Melbourne Institute Consumer Sentiment (SA),Australia,index points,2026-10,80.4,2026-11,78.2

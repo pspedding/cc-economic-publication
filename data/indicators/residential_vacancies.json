@@ -12,7 +12,7 @@
   "contextNarrative": "",
   "geography": "Central Coast",
   "basis": "Monthly count from the Residential Vacancies workbook column; not a percentage and not derived from the vacancy-rate series. Upstream count extraction has not been independently verified.",
-  "latestObservationMonth": "2026-10",
+  "latestObservationMonth": "2026-11",
   "validationStatus": "owner_supplied_source_unverified",
   "observationMonthKey": "YYYY-MM derived from workbook Effective Date; effective-day dates retained for compatibility",
   "series": [
@@ -238,7 +238,7 @@
     },
     {
       "date": "2026-11-01",
-      "value": null
+      "value": 359
     }
   ]
 }

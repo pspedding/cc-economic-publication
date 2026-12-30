@@ -229,13 +229,17 @@
     {
       "date": "2026-10-01",
       "value": -0.4
+    },
+    {
+      "date": "2026-11-01",
+      "value": -0.6
     }
   ],
   "geography": "Sydney GCCSA",
   "sourceUrl": "https://www.proptrack.com.au/home-price-index/",
   "sourceSeriesId": "PropTrack / Sydney / All dwellings / mom (descriptive mapping; no supplier code supplied)",
   "basis": "Publisher-reported, nominal all dwellings; historical release compilation, not verified latest-revised back-series",
-  "latestObservationMonth": "2026-10",
+  "latestObservationMonth": "2026-11",
   "observationMonthKey": "YYYY-MM observation month, not release date",
   "validationStatus": "verified",
   "contextNarrative": "PropTrack all-dwellings housing measure, distinct from Central Coast REA average prices. Historical report compilation with mixed published precision and revision vintages; no growth is calculated from medians. See the PropTrack source notice in National & Global Context.",

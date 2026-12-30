@@ -230,13 +230,17 @@
     {
       "date": "2026-10-01",
       "value": 36.7
+    },
+    {
+      "date": "2026-11-01",
+      "value": 25.6
     }
   ],
   "geography": "Australia",
   "sourceUrl": "https://www.rba.gov.au/statistics/tables/csv/f2.1-data.csv",
   "sourceSeriesId": "calculated: FCMYGBAG10 - FCMYGBAG2",
   "basis": "100 \u00d7 (10Y \u2212 2Y), both same-month RBA averages; missing input => blank",
-  "latestObservationMonth": "2026-10",
+  "latestObservationMonth": "2026-11",
   "validationStatus": "verified",
   "observationMonthKey": "YYYY-MM derived from date; never publication date"
 }

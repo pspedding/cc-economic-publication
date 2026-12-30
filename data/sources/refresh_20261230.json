@@ -1,0 +1,166 @@
+{
+  "as_of_utc": "2026-12-30",
+  "authoritative_workbook": {
+    "logical_path": "Dropbox /Moltbot/Cash_Rate_Economic_Data_Model_CC_LGA_updated - latest.xlsx",
+    "dropbox_revision": "663d3a983fbb80321afbe",
+    "sha256": "dd26c595a3262927c19b58a2e90d96740a574e1b643218dd10c82d131badd45a",
+    "dropbox_content_hash": "dad9d5faeeb028cc9621f69a10326b482a40bfdb0ce1db13950327c12adc1613"
+  },
+  "production_baseline": {
+    "commit": "8215435",
+    "data_sha256": "a5e8dec89e84e8dffed57cdfcc31a3df9e43a18d5ca7241508789ac723baaaed"
+  },
+  "deterministic_macro_run": {
+    "run_id": "20261230T161857-b3ecf668",
+    "status": "dry_run_passed",
+    "dry_run": true,
+    "input_sha256": "ad713ab5a41693ebdfee696aac2887b74789d5243d54e0531c0c938b2bc41d3b",
+    "config_sha256": "52f63c9839d813178415a5d41a8ad50624a00599aeece161d4a7b84168fba055",
+    "staged_sha256": "ebce0e6a8d8de7dcf185670a7e633c565d3d594bcbb7d6da61883810afea64e2",
+    "validation_sha256": "248baac080dd1c9e4a77a08051f3ac0250f23322c6a270e3bee2836fa851a61e"
+  },
+  "consolidation": {
+    "run_id": "f7e92135313c7db86bfdd9387f5292e84409af71eda61e3d677f36c222358061",
+    "manifest_sha256": "f7e92135313c7db86bfdd9387f5292e84409af71eda61e3d677f36c222358061",
+    "additional_csv_sha256": "92ee74551aff693852607d0b92db6680955b4b27e25cf6ffe0504fed62aeefc5",
+    "additional_metadata_sha256": "063b36d824849761e2aa1f5455a2249f9343618520eccbfd08963892815a3edb",
+    "housing_six_sha256": "9389132bc2dd9b3a85e0c6a2f124ad3682e599792a175dd3dc4fedeb5529aea0"
+  },
+  "sources": [
+    {
+      "url": "https://www.rba.gov.au/statistics/tables/xls/f06hist.xlsx",
+      "series_id": null,
+      "provider": null,
+      "sha256": "dc4000d5997d91eb5148c4ac87b83444092e8a9208bb42065fd98c490b6b111b",
+      "bytes": 1148942,
+      "retrieved_utc": "2026-12-30T05:18:57.794328+00:00",
+      "status": "downloaded"
+    },
+    {
+      "url": null,
+      "series_id": "FEDFUNDS",
+      "provider": "fred_api",
+      "sha256": null,
+      "bytes": 5880,
+      "retrieved_utc": "2026-12-30T05:18:57.794328+00:00",
+      "status": "downloaded",
+      "hash_note": "Authenticated FRED API response bytes are not retained by the existing extractor; staged output hash is recorded above."
+    },
+    {
+      "url": null,
+      "series_id": "IRLTLT01AUM156N",
+      "provider": "fred_api",
+      "sha256": null,
+      "bytes": 5933,
+      "retrieved_utc": "2026-12-30T05:18:57.794328+00:00",
+      "status": "downloaded",
+      "hash_note": "Authenticated FRED API response bytes are not retained by the existing extractor; staged output hash is recorded above."
+    },
+    {
+      "url": null,
+      "series_id": "PIORECRUSDM",
+      "provider": "fred_api",
+      "sha256": null,
+      "bytes": 6536,
+      "retrieved_utc": "2026-12-30T05:18:57.794328+00:00",
+      "status": "downloaded",
+      "hash_note": "Authenticated FRED API response bytes are not retained by the existing extractor; staged output hash is recorded above."
+    },
+    {
+      "url": null,
+      "series_id": "DCOILBRENTEU",
+      "provider": "fred_api",
+      "sha256": null,
+      "bytes": 124721,
+      "retrieved_utc": "2026-12-30T05:18:57.794328+00:00",
+      "status": "downloaded",
+      "hash_note": "Authenticated FRED API response bytes are not retained by the existing extractor; staged output hash is recorded above."
+    },
+    {
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EAXJO?period1=1640995200&period2=1798675200&interval=1d",
+      "series_id": null,
+      "provider": null,
+      "sha256": "45ca95d4f96fc1dce58aeb7ae95a672c9d28797aa73acef537773360dd58c06e",
+      "bytes": 114464,
+      "retrieved_utc": "2026-12-30T05:18:57.794328+00:00",
+      "status": "downloaded"
+    },
+    {
+      "url": "https://www.rba.gov.au/statistics/tables/csv/f11-data.csv",
+      "series_id": null,
+      "provider": null,
+      "sha256": "0f8e349dbce45ddd30d0a82e9e0da925f30cdf1830286b4e284599e50ea3c860",
+      "bytes": 34400,
+      "retrieved_utc": "2026-12-30T05:18:57.794328+00:00",
+      "status": "downloaded"
+    },
+    {
+      "url": "https://www.rba.gov.au/statistics/tables/xls/i02hist.xlsx",
+      "series_id": null,
+      "provider": null,
+      "sha256": "4c604896e45c577edd088e38c25781d73a6f5951ccb7cd522f03b5b79f9e4fe6",
+      "bytes": 150267,
+      "retrieved_utc": "2026-12-30T05:18:57.794328+00:00",
+      "status": "downloaded"
+    },
+    {
+      "url": "https://www.rba.gov.au/statistics/tables/xls/d02hist.xlsx",
+      "series_id": null,
+      "provider": null,
+      "sha256": "965d5b9c6e6604afe25b44fda8c5c6f129e5f82d6b45ef838cd51674f4eea273",
+      "bytes": 297676,
+      "retrieved_utc": "2026-12-30T05:18:57.794328+00:00",
+      "status": "downloaded"
+    },
+    {
+      "url": "https://www.rba.gov.au/statistics/tables/csv/f2.1-data.csv",
+      "sha256": "8350c5d494f5c1faefae34fbb50d7c6c9adc4229c612234d6730e0898ad766ed",
+      "bytes": 72292,
+      "status": "existing_snapshot",
+      "snapshot_checked_date": "2026-12-30",
+      "retrieval_note": "Existing source snapshot rechecked; this is not a fresh retrieval timestamp."
+    },
+    {
+      "url": "https://www.rba.gov.au/statistics/tables/csv/h3-data.csv",
+      "sha256": "74e4087d3153c70bf57791ad09f38cb26bd75ee5c016a3075502b883a1d45fa4",
+      "bytes": 30632,
+      "status": "existing_snapshot",
+      "snapshot_checked_date": "2026-12-30",
+      "retrieval_note": "Existing source snapshot rechecked; this is not a fresh retrieval timestamp."
+    },
+    {
+      "url": "https://www.roymorgan.com/morgan-poll/consumer-confidence-anz-roy-morgan-australian-cc-monthly-ratings",
+      "sha256": "2b85d482c3574ceed92226fd02448cec18d799789d8fdfc458ab09ab146d8a9d",
+      "bytes": 306751,
+      "status": "existing_snapshot",
+      "snapshot_checked_date": "2026-12-30",
+      "retrieval_note": "Existing source snapshot rechecked; this is not a fresh retrieval timestamp."
+    },
+    {
+      "url": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/oct-2026/5682003.xlsx",
+      "sha256": null,
+      "bytes": null,
+      "retrieved_date": "2026-12-30",
+      "status": "failed"
+    },
+    {
+      "url": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/oct-2026/5682019.xlsx",
+      "sha256": null,
+      "bytes": null,
+      "retrieved_date": "2026-12-30",
+      "status": "failed"
+    },
+    {
+      "url": "https://cdn.rea-group.com/wp-content/uploads/2026/12/01091522/realestatecomau-Home-Price-Report-November-2026.pdf",
+      "sha256": "e0d1f293e17d602988d21ef079c1eab375e9038eee118360c3aa3f22e75029fe",
+      "bytes": 2352567,
+      "retrieved_date": "2026-12-30",
+      "status": "downloaded",
+      "observation_month": "2026-11"
+    }
+  ],
+  "restricted_sources": [
+    "CRB unresolved; no new series or substitute activated"
+  ],
+  "publication": "not_permitted; review-only draft"
+}
