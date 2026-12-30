@@ -1,6 +1,6 @@
 # November 2026 refresh — draft reconciliation
 
-**Review only.** This branch does not update the authoritative workbook, merge, deploy, or change the extraction schedule. Source restrictions remain in force. The proposed bundle is not publication-ready until the issues below are reviewed.
+**Partial release approved by owner on 30 December 2026.** The owner requested publication of the available observations now and a later ABS catch-up. The authoritative workbook and extraction schedule remain unchanged. Source restrictions remain in force; missing ABS observations are not filled.
 
 ## Inventory and changes
 
@@ -117,4 +117,4 @@ Values below are raw published units, not display-format strings. “—” mean
 - Data invariants passed: 68 IDs; ordered unique calendar months; finite-or-null values; preserved geography, units, definitions, frequency and source metadata; zero pre-existing numeric/date overwrites; 52 value additions in October/November only; all 68 latest-month metadata values match their actual latest finite observation.
 - The refresh-specific Python suite: **18/18 passed**. Full Python suite: **34/37 passed**, 3 failures pinned to earlier fixed values/byte identity. Full Node suite: **87/101 passed**, 14 frozen-release failures. Legacy metadata/page/scatter standalone regressions also fail their historical fixed counts/byte identity. Their expectations were **not** changed. An additive offline dashboard harness passed for all 68 metadata entries, eight categories, Explorer/time series, scatter, Pearson correlation and seven-month lag; HTML and analytical JS modules are byte-identical to production. This is not rendered-browser acceptance.
 - Recovery baseline: production `origin/main` commit `8215435`; source workbook revision `663d3a983fbb80321afbe`, SHA-256 `dd26c595a3262927c19b58a2e90d96740a574e1b643218dd10c82d131badd45a`; staged run `f7e92135313c7db86bfdd9387f5292e84409af71eda61e3d677f36c222358061`. Revert the draft commit or discard the branch to restore the production baseline; no production state was touched.
-- Publication-readiness blockers: ABS October NSW source fetch failure; material historical ASX discrepancy; frozen regression suite not updated for a November release; owner approval required. **Do not merge or deploy.**
+- Known release limitations accepted for this partial publication: ABS October NSW source fetch failure; material historical ASX discrepancy held unchanged; frozen regression suite not updated for a November release. The owner approved deploying the available subset on 30 December 2026. Run a separate ABS catch-up after the source returns; do not backfill speculatively.
